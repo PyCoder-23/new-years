@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You, in 2027 — A New Year's Letter</title>
+  <meta name="description" content="A quiet, handcrafted New Year's letter and digital gift for every friend, familiar face, and kindred soul stepping into 2027." />
+  <meta name="theme-color" content="#080c18" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:title" content="For You, in 2027 — A New Year's Letter" />
+  <meta property="og:description" content="Open a quiet little letter and unseal a wish for the year ahead." />
+  <meta property="og:type" content="website" />
+
+  <!-- Editorial Typography: Cormorant Garamond (Serif) & Plus Jakarta Sans (Clean Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Atmospheric Sky Canvas (Drifting stars, soft horizon aura, delicate rising wishes) -->
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Horizon Glow, Poetic Aurora Ribbon & Fine Film Vignette -->
+  <div class="atmosphere-aurora" aria-hidden="true"></div>
+  <div class="atmosphere-horizon" aria-hidden="true"></div>
+  <div class="atmosphere-vignette" aria-hidden="true"></div>
+
+  <!-- Minimal Top Navigation Bar -->
+  <header class="top-bar" role="banner">
+    <div class="chapter-indicator" aria-label="Story progress">
+      <button type="button" class="progress-dot is-active" data-goto="opening" aria-label="Opening"></button>
+      <button type="button" class="progress-dot" data-goto="letter" aria-label="The Letter"></button>
+      <button type="button" class="progress-dot" data-goto="gift" aria-label="Your 2027 Gift"></button>
+      <button type="button" class="progress-dot" data-goto="closing" aria-label="Closing"></button>
+    </div>
+
+    <button
+      type="button"
+      id="audio-toggle"
+      class="audio-btn"
+      aria-pressed="false"
+      aria-label="Enable gentle ambient music"
+      title="Toggle gentle ambient music"
+    >
+      <span class="audio-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="audio-label">Sound Off</span>
+    </button>
+  </header>
+
+  <!-- Main Multi-Chapter Experience -->
+  <main id="experience" class="stage" role="main">
+
+    <!-- ==========================================
+         CHAPTER 1: IMMERSIVE OPENING
+         ========================================== -->
+    <section
+      id="scene-opening"
+      class="scene is-active"
+      aria-labelledby="opening-title"
+      tabindex="-1"
+    >
+      <div class="scene-inner opening-inner">
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">A quiet letter for the year ahead</p>
+
+        <h1 id="opening-title" class="year-display reveal-item" style="--delay: 0.35s">
+          <span class="year-numeral">2027</span>
+        </h1>
+
+        <div class="hairline-rule reveal-item" style="--delay: 0.55s" aria-hidden="true">
+          <span class="rule-diamond"></span>
+        </div>
+
+        <p class="opening-subtitle reveal-item" style="--delay: 0.72s">
+          For every friend, familiar face, and quiet soul<br class="desktop-break" />
+          who made this past year a little brighter.
+        </p>
+
+        <div class="action-row reveal-item" style="--delay: 0.95s">
+          <button type="button" id="btn-begin" class="btn-primary">
+            <span>Open Your Letter</span>
+            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <p class="subtle-hint reveal-item" style="--delay: 1.25s">
+          Take a slow breath. Tap anywhere in the sky to send up a quiet spark.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CHAPTER 2: THE HEARTFELT LETTER
+         ========================================== -->
+    <section
+      id="scene-letter"
+      class="scene"
+      aria-labelledby="letter-heading"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <article class="scene-inner letter-inner">
+        <p class="eyebrow reveal-item" style="--delay: 0.12s">December 31 — Turning the Page</p>
+
+        <h2 id="letter-heading" class="letter-salutation reveal-item" style="--delay: 0.28s">
+          Hey friend,
+        </h2>
+
+        <div class="letter-body">
+          <p class="reveal-item" style="--delay: 0.48s">
+            Before the clock slips quietly into a new year, I wanted to leave something small and unhurried here for you. Whether we talk every day, share the occasional laugh across a screen, or you simply wandered into my corner of the internet along the way—thank you for being part of my world.
+          </p>
+
+          <p class="reveal-item" style="--delay: 0.70s">
+            I know this past year asked a lot of us. It carried loud days, quiet doubts, detours we never planned for, and small victories nobody else saw. If you are standing here tonight feeling tired, proud, hopeful, or somewhere softly in between—I am genuinely glad you made it here.
+          </p>
+
+          <p class="reveal-item" style="--delay: 0.92s">
+            As 2027 begins, I am wishing you mornings that do not feel rushed, rooms where you feel completely understood, courage for the things you have been quietly dreaming about, and moments of ordinary joy that catch you completely off guard.
+          </p>
+
+          <p class="letter-signoff reveal-item" style="--delay: 1.14s">
+            I left a little keepsake for you on the next page—<br />
+            <em>with gratitude, always.</em>
+          </p>
+        </div>
+
+        <div class="action-row reveal-item" style="--delay: 1.36s">
+          <button type="button" id="btn-to-gift" class="btn-primary">
+            <span>Unseal Your 2027 Gift</span>
+            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- ==========================================
+         CHAPTER 3: THE MAGICAL DIGITAL GIFT
+         ========================================== -->
+    <section
+      id="scene-gift"
+      class="scene"
+      aria-labelledby="gift-heading"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <div class="scene-inner gift-inner">
+        <p class="eyebrow reveal-item" style="--delay: 0.12s">A Keepsake Drawn for You</p>
+        <h2 id="gift-heading" class="section-title reveal-item" style="--delay: 0.28s">
+          A Wish for Your 2027
+        </h2>
+
+        <!-- Interactive Sealed Envelope Stage -->
+        <div class="gift-stage reveal-item" style="--delay: 0.45s">
+          <button
+            type="button"
+            id="envelope-trigger"
+            class="envelope-wrap"
+            aria-label="Open your glowing New Year wish envelope"
+            aria-expanded="false"
+          >
+            <div class="envelope-aura" aria-hidden="true"></div>
+            <div class="envelope">
+              <div class="envelope-back"></div>
+              <div class="envelope-letter-peek">
+                <span class="peek-line"></span>
+                <span class="peek-line short"></span>
+              </div>
+              <div class="envelope-pocket"></div>
+              <div class="envelope-flap"></div>
+              <div class="wax-seal" aria-hidden="true">
+                <span class="wax-monogram">27</span>
+              </div>
+            </div>
+            <span class="envelope-caption">Tap to break the seal</span>
+          </button>
+
+          <!-- Revealed Wish Card (Appears gracefully once unsealed) -->
+          <div
+            id="wish-card"
+            class="wish-card"
+            role="region"
+            aria-live="polite"
+            aria-label="Your revealed 2027 wish"
+            hidden
+          >
+            <div class="wish-card-border" aria-hidden="true"></div>
+            <div class="wish-meta">
+              <span class="wish-number" id="wish-number">Wish No. 01</span>
+              <span class="wish-year">MMXXVII</span>
+            </div>
+            <p class="wish-theme" id="wish-theme">On Quiet Courage</p>
+            <blockquote class="wish-quote" id="wish-text"></blockquote>
+            <p class="wish-blessing" id="wish-blessing"></p>
+          </div>
+        </div>
+
+        <!-- Post-Reveal Controls -->
+        <div id="gift-controls" class="gift-controls" hidden>
+          <div class="action-row action-row-compact">
+            <button type="button" id="btn-another-wish" class="btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M13.5 8A5.5 5.5 0 1 1 11.89 4.11M13.5 2.5V5.5H10.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>Draw Another Wish</span>
+            </button>
+
+            <button type="button" id="btn-release-lantern" class="btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 2L9.4 6.2L13.8 7.6L9.4 9L8 13.2L6.6 9L2.2 7.6L6.6 6.2L8 2Z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+              </svg>
+              <span>Send a Light to the Sky</span>
+            </button>
+          </div>
+
+          <p class="lantern-counter" id="lantern-counter" aria-live="polite"></p>
+
+          <div class="action-row">
+            <button type="button" id="btn-to-closing" class="btn-primary">
+              <span>Step Into 2027</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CHAPTER 4: ATMOSPHERIC CLOSING & SHARE
+         ========================================== -->
+    <section
+      id="scene-closing"
+      class="scene"
+      aria-labelledby="closing-heading"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <div class="scene-inner closing-inner">
+        <p class="eyebrow reveal-item" style="--delay: 0.15s">Here's to What Comes Next</p>
+
+        <h2 id="closing-heading" class="closing-headline reveal-item" style="--delay: 0.35s">
+          May 2027 find you gentle,<br />
+          unafraid, and deeply well.
+        </h2>
+
+        <div class="hairline-rule reveal-item" style="--delay: 0.55s" aria-hidden="true">
+          <span class="rule-diamond"></span>
+        </div>
+
+        <p class="closing-note reveal-item" style="--delay: 0.72s">
+          Whatever you carry into the midnight hour—may the heavy parts soften, may the right doors open effortlessly, and may you always remember there are people out here quietly rooting for you.
+        </p>
+
+        <p class="closing-signature reveal-item" style="--delay: 0.92s">
+          Happy New Year, friend.
+        </p>
+
+        <!-- Compact Keepsake Recap -->
+        <div class="closing-wish-recap reveal-item" style="--delay: 1.06s" id="closing-wish-recap">
+          <span class="recap-label">Your 2027 Wish</span>
+          <p class="recap-quote" id="recap-quote"></p>
+        </div>
+
+        <!-- Shareable Greeting & Keepsake Download -->
+        <div class="action-row action-row-compact reveal-item" style="--delay: 1.22s">
+          <button type="button" id="btn-save-card" class="btn-primary">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 2.5V10.5M8 10.5L5 7.5M8 10.5L11 7.5M3 13H13" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Save Keepsake Card</span>
+          </button>
+
+          <button type="button" id="btn-share-greeting" class="btn-secondary">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M11.5 5.5A2 2 0 1 0 11.5 1.5A2 2 0 0 0 11.5 5.5ZM4.5 10A2 2 0 1 0 4.5 6A2 2 0 0 0 4.5 10ZM11.5 14.5A2 2 0 1 0 11.5 10.5A2 2 0 0 0 11.5 14.5ZM6.2 9L9.8 11.4M9.8 4.6L6.2 7" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/>
+            </svg>
+            <span>Share This Greeting</span>
+          </button>
+        </div>
+
+        <div class="replay-wrap reveal-item" style="--delay: 1.42s">
+          <button type="button" id="btn-replay" class="btn-text">
+            Experience Again
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Subtle Accessible Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
